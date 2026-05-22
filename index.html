@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>V6Shop</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <div class="logo">
+            <span class="v6">V6</span>Shop
+        </div>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Որոնել ապրանք..."
+                onkeyup="searchProducts()"
+                >
+            <button>🔍</button>
+        </div>
+
+        <div class="header-buttons">
+
+            <a href="login.html">Մուտք</a>
+
+            <a href="register.html">Գրանցում</a>
+
+            <a href="cart.html">🛒 Զամբյուղ</a>
+
+        </div>
+
+    </header>
+
+    <!-- NAVBAR -->
+    <nav>
+
+        <a href="#">Գլխավոր</a>
+        <a href="#">Մեր մասին</a>
+        <a href="#">Կոնտակտներ</a>
+
+    </nav>
+
+    <!-- MAIN -->
+    <main>
+
+        <!-- SIDEBAR -->
+        <aside>
+
+            <div class="side-section">
+                <h3>Մեր մասին</h3>
+
+                <p>
+                    V6Shop-ը նորաձև հագուստի,
+                    կոշիկների և պայուսակների
+                    առցանց խանութ է։
+                </p>
+            </div>
+
+            <div class="side-section">
+                <h3>Կոնտակտներ</h3>
+
+                <p>📞 +374 99 12 34 56</p>
+                <p>📧 info@v6shop.am</p>
+                <p>📍 Երևան, Հայաստան</p>
+            </div>
+
+        </aside>
+
+        <!-- CATEGORIES -->
+<section class="categories">
+
+    <!-- CLOTHES -->
+    <div class="card">
+        <img src="images/clothes.jpg" alt="Հագուստ">
+
+        <h2>Հագուստ</h2>
+
+        <a href="clothes.html">Դիտել</a>
+    </div>
+
+    <!-- SHOES -->
+    <div class="card">
+        <img src="images/shoes.jpg" alt="Կոշիկներ">
+
+        <h2>Կոշիկներ</h2>
+
+        <a href="shoes.html">Դիտել</a>
+    </div>
+
+    <!-- BAGS -->
+    <div class="card">
+        <img src="images/bags.jpg" alt="Պայուսակներ">
+
+        <h2>Պայուսակներ</h2>
+
+        <a href="bags.html">Դիտել</a>
+    </div>
+
+</section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>© 2026 V6Shop | Բոլոր իրավունքները պաշտպանված են</p>
+
+    </footer>
+
+</body>
+</html>
